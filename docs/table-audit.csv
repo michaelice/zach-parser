@@ -1,0 +1,81 @@
+source_page,visual_row,side,expected_id,expected_item,expected_value,parsed_id,parsed_item,parsed_value,id_ok,item_ok,value_ok
+6,1,left,1,三氯甲烷,0.06,1,三氟甲烷,0. 06,True,False,True
+6,2,left,2,四氯化碳,0.002,2,四氯化碳,0. 002,True,True,True
+6,3,left,3,三溴甲烷,0.1,3,三漠甲烷,0.1,True,False,True
+6,4,left,4,二氯甲烷,0.02,4,二氯甲烷,0. 02,True,True,True
+6,5,left,5,"1,2-二氯乙烷",0.03,5,"1,2-二氯乙烷",0.03,True,True,True
+6,6,left,6,环氧氯丙烷,0.02,6,」环氧氯丙烷,0. 02,True,False,True
+6,7,left,7,氯乙烯,0.005,7,氯乙烯,0. 005,True,True,True
+6,8,left,8,"1,1-二氯乙烯",0.03,8,"1,1-二氯乙烯",0. 03,True,True,True
+6,9,left,9,"1,2-二氯乙烯",0.05,,"1,2-二氨乙烯",0. 05,False,False,True
+6,10,left,10,三氯乙烯,0.07,10,三氯乙烯,0. 07,True,True,True
+6,11,left,11,四氯乙烯,0.04,11,四氯乙烯,0. 04,True,True,True
+6,12,left,12,氯丁二烯,0.002,12,氨丁二烯,0. 002,True,False,True
+6,13,left,13,六氯丁二烯,0.0006,13,六氯丁二烯,0. 0006,True,True,True
+6,14,left,14,苯乙烯,0.02,14,苯乙烯,0. 02,True,True,True
+6,15,left,15,甲醛,0.9,15,甲醛,0.9,True,True,True
+6,16,left,16,乙醛,0.05,16,乙醛,0. 05,True,True,True
+6,17,left,17,丙烯醛,0.1,17,丙烯醛,0. 1,True,True,True
+6,18,left,18,三氯乙醛,0.01,18,三氨乙醛,0.01,True,False,True
+6,19,left,19,苯,0.01,19,苯,0. 01,True,True,True
+6,20,left,20,甲苯,0.7,20,甲苯,0. 7,True,True,True
+6,21,left,21,乙苯,0.3,21,乙苯,0.3,True,True,True
+6,22,left,22,二甲苯①,0.5,22,二甲苯①,0.5,True,True,True
+6,23,left,23,异丙苯,0.25,23,异丙苯,0. 25,True,True,True
+6,24,left,24,氯苯,0.3,24,氨苯,.0.3,True,False,False
+6,25,left,25,"1,2-二氯苯",1.0,25,"1,2-二氨苯",1.0,True,False,True
+6,26,left,26,"1,4-二氯苯",0.3,26,"1,4-二氨苯",0.3,True,False,True
+6,27,left,27,三氯苯②,0.02,27,三氨苯②,0. 02,True,False,True
+6,28,left,28,四氯苯③,0.02,28,四氨苯③,0.02,True,False,True
+6,1,right,29,六氯苯,0.05,29,六氯苯,.·0.05,True,True,False
+6,2,right,30,硝基苯,0.017,30,硝基苯,0. 017,True,True,True
+6,3,right,31,二硝基苯④,0.5,31,二硝基苯④,0.5,True,True,True
+6,4,right,32,"2,4-二硝基甲苯",0.0003,32,2，4-二硝基甲苯,0.0003,True,False,True
+6,5,right,33,"2,4,6-三硝基甲苯",0.5,33,"2，4,6-三硝基甲苯",0.5,True,False,True
+6,6,right,34,硝基氯苯⑤,0.05,34,硝基氯苯,0. 05,True,False,True
+6,7,right,35,"2,4-二硝基氯苯",0.5,35,2，4-二硝基氯苯,0.5,True,False,True
+6,8,right,36,"2,4-二氯苯酚",0.093,36,"2,4-二氯苯酚",0.093,True,True,True
+6,9,right,37,"2,4,6-三氯苯酚",0.2,37,"2.4,6-三氯苯酚",0.2,True,False,True
+6,10,right,38,五氯酚,0.009,38,五氟酚,0.009,True,False,True
+6,11,right,39,苯胺,0.1,39,苯胺,0.1,True,True,True
+6,12,right,40,联苯胺,0.0002,40,联苯胺,0. 0002,True,True,True
+6,13,right,41,丙烯酰胺,0.0005,41,丙烯酰胺,0. 0005,True,True,True
+6,14,right,42,丙烯腈,0.1,42,丙烯睛,0. 1,True,False,True
+6,15,right,43,邻苯二甲酸二丁酯,0.003,43,邻苯二甲酸二丁酯,0. 003,True,True,True
+6,16,right,44,邻苯二甲酸二(2-乙基己基)酯,0.008,44,邻苯二甲酸二(2-乙基已基)酯,0. 008,True,False,True
+6,17,right,45,水合肼,0.01,45,水合肼,0. 01,True,True,True
+6,18,right,46,四乙基铅,0.0001,46,四乙基铅,0. 0001,True,True,True
+6,19,right,47,吡啶,0.2,47,吡啶,0. 2,True,True,True
+6,20,right,48,松节油,0.2,48,松节油,0.2,True,True,True
+6,21,right,49,苦味酸,0.5,49,苦味酸,0.5,True,True,True
+6,22,right,50,丁基黄原酸,0.005,50,丁基黄原酸,0. 005,True,True,True
+6,23,right,51,活性氯,0.01,51,活性氯,0.01,True,True,True
+6,24,right,52,滴滴涕,0.001,52,滴滴涕,0.001,True,True,True
+6,25,right,53,林丹,0.002,53,林丹,0.002,True,True,True
+6,26,right,54,环氧七氯,0.0002,54,环氧七氯,0.0002,True,True,True
+6,27,right,55,对硫磷,0.003,55,对硫磷,0. 003,True,True,True
+6,28,right,56,甲基对硫磷,0.002,56,甲基对硫磷,0.002,True,True,True
+7,1,left,57,马拉硫磷,0.05,57,马拉硫磷,0. 05,True,True,True
+7,2,left,58,乐果,0.08,58,乐果,0.08,True,True,True
+7,3,left,59,敌敌畏,0.05,59,敌敌畏,0. 05,True,True,True
+7,4,left,60,敌百虫,0.05,60,敌百虫,0.05,True,True,True
+7,5,left,61,内吸磷,0.03,61,内吸磷,0.03,True,True,True
+7,6,left,62,百菌清,0.01,62,百菌清,0.01,True,True,True
+7,7,left,63,甲萘威,0.05,63,甲萘威,0. 05,True,True,True
+7,8,left,64,溴氰菊酯,0.02,64,溴氰菊酯,0. 02,True,True,True
+7,9,left,65,阿特拉津,0.003,65,阿特拉津,0.003,True,True,True
+7,10,left,66,苯并(a)芘,2.8e-6,66,苯并(a)芘,2.8x10-6,True,True,False
+7,11,left,67,甲基汞,1.0e-6,67,甲基汞,1. 0×10-s,True,True,False
+7,12,left,68,多氯联苯⑥,2.0e-5,68,多氯联苯,2.0X10-5,True,False,False
+7,1,right,69,微囊藻毒素-LR,0.001,69,微囊藻毒素-LR,0.001,True,True,True
+7,2,right,70,黄磷,0.003,70,黄磷,0. 003,True,True,True
+7,3,right,71,钼,0.07,71,钼,0.07,True,True,True
+7,4,right,72,钴,1.0,72,钴,1. 0,True,True,True
+7,5,right,73,铍,0.002,73,铍,0.002,True,True,True
+7,6,right,74,硼,0.5,74,硼,0.5,True,True,True
+7,7,right,75,锑,0.005,75,锑,0. 005,True,True,True
+7,8,right,76,镍,0.02,76,镍,0. 02,True,True,True
+7,9,right,77,钡,0.7,77,,0.7,True,False,True
+7,10,right,78,钒,0.05,78,钒,0. 05,True,True,True
+7,11,right,79,钛,0.1,79,钛,0. 1,True,True,True
+7,12,right,80,铊,0.0001,80,铊,0. 0001,True,True,True

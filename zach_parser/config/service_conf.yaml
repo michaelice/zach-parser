@@ -1,0 +1,24 @@
+minio:
+  user: ""
+  password: ""
+  host: ""
+  prefix: "http://127.0.0.1:8080/objects/"
+s3:
+  access_key: ""
+  secret_key: ""
+  region: ""
+  endpoint: ""
+  prefix: ""
+service:
+  environment: "OBJECT_STORAGE"
+  use_storage: "LOCAL"
+  max_job_number: 2
+  time_out: 600
+  IMG_BASE64_PREFIX: "data:image/png;base64,"
+  default_bucket: "documents"
+  cdn_upload_url: ""
+  call_back_url: ""
+  model_gateway_url: ""
+prompts:
+  vision_prompt: "Describe the image accurately."
+  table_prompt: "Transcribe the table, preserving rows, columns, units and footnotes."

@@ -1,0 +1,6 @@
+**
+!requirements.txt
+!zach_parser/
+!zach_parser/**/
+!zach_parser/**/*.py
+!zach_parser/config/service_conf.yaml

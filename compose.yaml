@@ -1,0 +1,14 @@
+services:
+  parser:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ${ZACH_PARSER_RUNTIME_DIR:-../parser-runtime}:/runtime:ro
+      - objects:/state
+    environment:
+      ZACH_PARSER_CACHE_ROOT: /state/cache
+      ZACH_PARSER_MINIO_PREFIX: "http://127.0.0.1:8080/objects/"
+    init: true
+volumes:
+  objects:
